@@ -85,15 +85,6 @@
     .saturn-wrap { flex-shrink:0; margin-top:0.3rem; animation:saturnSpin 30s linear infinite; opacity:0.9; }
     @keyframes saturnSpin { to{transform:rotate(360deg);} }
 
-    .sun-deco {  position: fixed;  bottom: 2rem; left: 3rem; pointer-events: none; z-index: 1;  opacity: 0.16;  animation: sunSpin 40s linear infinite;
-}@keyframes sunSpin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}
 
 
     .eyebrow { font-size:0.7rem; text-transform:uppercase; letter-spacing:3px; color:var(--peach); font-weight:400; margin-bottom:0.6rem; opacity:0.8; }
@@ -239,7 +230,7 @@ document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;});
 document.addEventListener('mousedown',()=>{dot.style.transform='translate(-50%,-50%) scale(1.8)';ring.style.width='40px';ring.style.height='40px';});
 document.addEventListener('mouseup',()=>{dot.style.transform='translate(-50%,-50%) scale(1)';ring.style.width='28px';ring.style.height='28px';});
 
-const glyphs=['✿','🌸','✦','❀','✧','⋆','✾','❋','✦','🌼'];
+const glyphs=['✿','🌸','✦','❀','✧','⋆','✾','❋','✦','🌼','🍀'];
 const colors=['#f5c842','#f7d96a','#f9e48a','#fbedb0','#f5c842','#fff0a0','#f0d060'];
 let lastT=0;
 document.addEventListener('mousemove',e=>{
