@@ -154,7 +154,7 @@ document.addEventListener('mousemove',e=>{mx=e.clientX;my=e.clientY;});
 (function animCursor(){rx+=(mx-rx)*0.14;ry+=(my-ry)*0.14;dot.style.left=mx+'px';dot.style.top=my+'px';ring.style.left=rx+'px';ring.style.top=ry+'px';requestAnimationFrame(animCursor);})();
 document.addEventListener('mousedown',()=>{dot.style.transform='translate(-50%,-50%) scale(1.8)';ring.style.width='40px';ring.style.height='40px';});
 document.addEventListener('mouseup',()=>{dot.style.transform='translate(-50%,-50%) scale(1)';ring.style.width='28px';ring.style.height='28px';});
-const glyphs=['✿','🌸','✦','❀','✧','⋆','✾','❋','✦','🌼'],colors=['#f5c842','#f7d96a','#f9e48a','#fbedb0','#f5c842','#fff0a0','#f0d060'];
+const glyphs=['✿','🌸','✦','❀','✧','⋆','✾','❋','✦','🌼','🍀'],colors=['#f5c842','#f7d96a','#f9e48a','#fbedb0','#f5c842','#fff0a0','#f0d060'];
 let lastT=0;
 document.addEventListener('mousemove',e=>{const now=Date.now();if(now-lastT<45)return;lastT=now;if(Math.random()>0.6)return;const el=document.createElement('div');el.className='spark';el.textContent=glyphs[Math.floor(Math.random()*glyphs.length)];const off=(Math.random()-0.5)*18;el.style.cssText=`left:${e.clientX+off}px;top:${e.clientY+off}px;color:${colors[Math.floor(Math.random()*colors.length)]};font-size:${0.6+Math.random()*0.8}rem;text-shadow:0 0 6px rgba(245,200,66,0.8);`;document.body.appendChild(el);setTimeout(()=>el.remove(),900);});
 </script>
