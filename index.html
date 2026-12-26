@@ -85,6 +85,17 @@
     .saturn-wrap { flex-shrink:0; margin-top:0.3rem; animation:saturnSpin 30s linear infinite; opacity:0.9; }
     @keyframes saturnSpin { to{transform:rotate(360deg);} }
 
+    .sun-deco {  position: fixed;  bottom: 2rem; left: 3rem; pointer-events: none; z-index: 1;  opacity: 0.16;  animation: sunSpin 40s linear infinite;
+}@keyframes sunSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+
     .eyebrow { font-size:0.7rem; text-transform:uppercase; letter-spacing:3px; color:var(--peach); font-weight:400; margin-bottom:0.6rem; opacity:0.8; }
     .site-title { font-family:'Cormorant Garamond',serif; font-size:3.2rem; font-weight:300; line-height:1.0; color:var(--text); margin-bottom:0.5rem; letter-spacing:-1px; }
     .site-title em { font-style:italic; background:linear-gradient(135deg,var(--pink-soft),var(--peach-soft)); -webkit-background-clip:text; -webkit-text-fill-color:transparent; background-clip:text; }
